@@ -1,0 +1,9 @@
+SECURITY NEW YORK STATE & TRI-STATE AREA
+
+In the present atmosphere, equipped and unarmed security is required like never before previously. Security monitors have an imperative impact of the insurance of organizations, habitations and get-together inside New York City. The activity of a security watch is to ensure, protect, watch and screen territories to forestall savagery, robbery, vandalism, harms, trespassing and other unlawful behaviors. They are additionally expected to monitor swarms safe and at shows, mobilizes, donning occasions, etc. Security Guards are experts who are not utilized as cops, rather a Special Officer.
+
+[Security New York](https://www.sightfulservices.com/) offers proficient officers to address the majority of your issues, for example, resource insurance, individual assurance, retail misfortune counteractive action, extraordinary occasions thus significantly more. Our outfitted and unarmed Special Officers whether formally dressed or regular clothes are accessible 24 hours per day-7 days seven days to meet your security needs. They experience broad preparing to guarantee that they are set up to deal with whatever comes their route while on obligation. Our Guards are prepared to work metal finders, and screen unsafe and perilous materials.
+
+Our outfitted Special Officers are resigned and dynamic military veterans, cops, rectification officers and people with long stretches of understanding and prepared authorized guns specialists. All our Special Officers are NYS affirmed Security Guards and require preparing every year to be utilized with Sightful Services. Our activity is to secure your organizations, property, workers, and clients guaranteeing you can focus on your occasion, business and every day life.
+
+Credits : [https://www.sightfulservices.com/](https://www.sightfulservices.com/)
